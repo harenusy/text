@@ -1,0 +1,5 @@
+﻿# build artifacts
+source/server
+source/a.out
+*.o
+
